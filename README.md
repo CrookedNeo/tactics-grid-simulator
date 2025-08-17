@@ -1,7 +1,7 @@
 # Tactics Grid Simulator (Java)
 
 An object-oriented miniature tactics/defense sandbox to demonstrate inheritance, grid navigation, and turn logic. 
-Refactored from coursework into a standalone project with a simple CLI demo.
+Refactored from coursework into a standalone project with a simple CLI demo. Built 02/2025.
 
 ## Features
 - **Grid model**: castle ↔ path ↔ camp with bi-directional links
